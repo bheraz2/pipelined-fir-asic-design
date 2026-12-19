@@ -2,6 +2,8 @@
 
 Four-tap symmetric FIR low-pass filter implemented in SystemVerilog and taken through synthesis, physical design and verification in 45 nm CMOS at a 300 MHz target clock.
 
+<img width="697" height="651" alt="image" src="https://github.com/user-attachments/assets/92f20681-ca4b-4b0c-ae58-36d652dc42f7" />
+
 ## Architecture
 
 - Three-stage pipeline with symmetric pre-addition, shift-and-add multiplication by three, and final addition and normalization.
@@ -9,6 +11,8 @@ Four-tap symmetric FIR low-pass filter implemented in SystemVerilog and taken th
 - MATLAB golden model and self-checking testbench covering eight stimulus patterns.
 
 ## Recorded project results
+
+<img width="827" height="417" alt="image" src="https://github.com/user-attachments/assets/ed3ce861-bb7a-4747-bdfd-84d4a29666a5" />
 
 | Metric | Result |
 |---|---:|
